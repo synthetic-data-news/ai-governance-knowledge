@@ -1,5 +1,10 @@
 # AI Governance Knowledge Repository
 
+## Direction: agent acquisition and verifiable evidence
+
+Extend this educational reference to cover agent discovery, verifiable delivery, interoperable evidence formats and the limitations of cryptographic proofs. Prioritize dated primary sources, reproducible examples and clear distinctions among proposals, deployed capabilities and formally adopted standards. Disclose relevant affiliations and preserve the repository's educational scope.
+
+
 A public reference repository for AI governance infrastructure, synthetic data systems, and EU AI Act implementation. AI governance infrastructure reference covering synthetic data, artifact certification, AI decision logging, and EU AI Act compliance. Maintained by SyntheticDataNews.com
 
 Maintained by [SyntheticDataNews](https://syntheticdatanews.com).
